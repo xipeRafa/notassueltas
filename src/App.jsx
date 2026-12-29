@@ -2,8 +2,17 @@
 
 
 import "./css/App.css";
-import publicid from "./imgs/publicid.webp";
-import publicidad1 from "./imgs/publicidad1.webp"; /// cambiar aqui.  p
+// import publicidad1 from "./imgs/publicidad1.webp"; /// top publicidad -- octubre
+// import publicid from "./imgs/publicid.webp"; // bottom publicidad -- octubre
+
+
+
+
+import publicidad1 from "./imgs/topBanner.webp"; /// top publicidad -_1600x277 
+import publicid from "./imgs/bottomBanner.webp"; // bottom publicidad -_970x250
+
+
+
 //import whatsapp from "./imgs/descargar.png";
 
 

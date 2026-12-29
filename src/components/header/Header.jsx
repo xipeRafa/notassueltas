@@ -7,12 +7,15 @@ import './header.css'
 
 import banner1 from "../../imgs/banner-orange.webp";
 
-import publicidad1 from "../../imgs/publicidad1.webp";
+// import publicidad1 from "../../imgs/publicidad1.webp";
 
-import publicidad2 from "../../imgs/publicidad123.webp";
-import publicidad3 from "../../imgs/publicidad123.webp";
-import publicidad4 from "../../imgs/medio.webp";  // publicidad entre texto
-// import Banner from '../banner/Banner'
+//import publicidad2 from "../../imgs/publicidad123.webp"; // right -_300X600 ( bannerSide )
+//import publicidad3 from "../../imgs/publicidad123.webp"; // left -_300X600 ( bannerSide )
+//import publicidad4 from "../../imgs/medio.webp";  -_300x100 ( publicidad entre texto )
+
+
+import bannerSide from "../../imgs/bannerSide.webp"; // right
+import publicidad4 from "../../imgs/betweenBanner.webp";  // publicidad entre texto
 
 import {arr} from './arr.jsx'
 
@@ -191,12 +194,12 @@ const scrollToTopDiv = () => {
 
           <div className={modalState ? 'modalNoticia' : 'display-none'} ref={divRef}>
 
-                  <div className="publicidad1 sombra" >
+                 {/* <div className="publicidad1 sombra" >
                       <img src={publicidad1}  />
-                  </div>
+                  </div>*/}
 
                     <div className='publicidadModal1'>
-                         <img src={publicidad3} />
+                         <img src={bannerSide} />
                     </div>
 
                   <div className='headerModal'>
@@ -263,7 +266,7 @@ const scrollToTopDiv = () => {
                  ))}
 
                 <div className='publicidadModal2'>
-                         <img src={publicidad2}/>
+                         <img src={bannerSide}/>
                          <button className='regresar regresarBottom2' onClick={()=>{setModalState(false), scrollToTopDiv()}}> ⇦ REGRESAR</button>
                 </div>
 
